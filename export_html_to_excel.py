@@ -10,10 +10,10 @@ from openpyxl.cell.text import InlineFont
 # =========================================================
 CONNECTION_STRING = (
     "DRIVER={ODBC Driver 17 for SQL Server};"
-    "SERVER=192.168.0.15;"
+    "SERVER=192.xxx.xxx.xxx;"
     "DATABASE=WordingsDb;"
-    "UID=userlocal;"
-    "PWD=userlocal"
+    "UID=mahoausername;"
+    "PWD=mahoamakhau"
 )
 
 
